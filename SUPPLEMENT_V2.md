@@ -1,4 +1,4 @@
-# Reproduction guide: PDDR-DOLS 2.0.0
+# Reproduction guide: PDDR-DOLS 2.0.1
 
 ## Offline paper verification
 
@@ -153,7 +153,8 @@ are substituted into the historical optimization context.
 
 ## Release boundary
 
-Version `2.0.0` packages the revised analysis. The deterministic records were
-generated with `2.0.0.dev0`. Their manifest retains the original software
+Version `2.0.1` packages the complete revised analysis. The `v2.0.0` tag
+points to an earlier snapshot without these files. The deterministic
+records were generated with `2.0.0.dev0`. Their manifest retains the original software
 version, code hashes and protocol signature. These document data generation,
 not the version of the offline analysis. A fresh run uses a separate manifest.

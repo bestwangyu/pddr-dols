@@ -6,7 +6,7 @@ downloads are performed by the reproduction scripts; OpenML and UCI control
 availability and licensing of their respective source datasets. The software
 MIT license does not purport to relicense those third-party datasets.
 
-## Version 2.0.0
+## Version 2.0.1
 
 Use `paper_v2/` for the revised Tables 2-9 and Figures 2-4. It contains
 the recalculated statistics, raw plotting values, audit report and checksums.
@@ -18,7 +18,7 @@ signs, comparisons and a description of the archived protocols.
 ## Original inputs and historical reports
 
 The table below describes the earlier archive. Its raw observations
-remain inputs to version 2.0.0. Its derived reports do not supersede
+remain inputs to version 2.0.1. Its derived reports do not supersede
 the recalculated statistics under `paper_v2/`.
 
 | Directory | Contents | Manuscript use |

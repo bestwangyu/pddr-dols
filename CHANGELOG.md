@@ -1,6 +1,10 @@
 # Version history
 
-## 2.0.0
+## 2.0.1
+
+This corrective release includes the revision files missing from the
+published v2.0.0 source snapshot. Use v2.0.1 for the revised tables and
+figures. The correction does not require new model training or search runs.
 
 PDDR-DOLS parameters, operators and the original paper-data archives are unchanged.
 
@@ -22,7 +26,6 @@ PDDR-DOLS parameters, operators and the original paper-data archives are unchang
   and paired dataset bootstrap confidence intervals.
 - Add the missing statsmodels dependency needed by existing reproduction
   analysis scripts.
-
 - Archive 210 deterministic results across 70 fold files and export the
   numerical sources for Tables 2-9 and Figures 2-4.
 - Recompute paired tests for the separately timed domain experiment. Distinguish
@@ -30,7 +33,15 @@ PDDR-DOLS parameters, operators and the original paper-data archives are unchang
 - Verify 150 checksums and reproduce the archived results offline with
   `bash scripts/reproduce_paper_v2.sh`. Training and prediction caches are not needed.
 
-## Existing archived results
+## 2.0.0 — superseded for the revised analyses
+
+The [v2.0.0 archive](https://doi.org/10.5281/zenodo.25625018) corresponds
+to commit `ff418ee`. Its release notes described a supplement not included
+in that commit. In particular, `data/revision_v2/`, `data/paper_v2/` and
+`scripts/reproduce_paper_v2.sh` are absent. The tag and DOI are retained
+for provenance.
+
+## 1.0.1 — existing archived results
 
 The earlier code/data archive is available at
 https://doi.org/10.5281/zenodo.23119297. The `data/general_14/`,
