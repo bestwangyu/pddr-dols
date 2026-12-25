@@ -1,0 +1,538 @@
+{
+  "schema": "pddr-dols-revision-supplement-v1",
+  "signature": "704dc9400e0ee0abae1a395406cdd013cc7488eaa92ebe5d892c3494604f45fe",
+  "records": [
+    {
+      "dataset": "spambase",
+      "seed": 20260820,
+      "fold": 0,
+      "optimization_seed": null,
+      "algorithm": "full_ensemble",
+      "method_name": "Full ensemble",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 2944,
+        "validation": 736,
+        "test": 921
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.06114130434782609,
+          1.0,
+          0.2149003623188406
+        ]
+      ],
+      "raw_masks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.06114130434782609,
+          1.0,
+          0.2149003623188406
+        ]
+      ],
+      "path_masks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "best_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "best_validation_objectives": [
+        0.06114130434782609,
+        1.0,
+        0.2149003623188406
+      ],
+      "test_error": 0.07057546145494029,
+      "test_margin_loss": 0.23145132102786828,
+      "selected_count": 12,
+      "evaluation_count": 1,
+      "unique_evaluation_count": 1,
+      "algorithm_runtime_seconds": 0.0004475919995456934,
+      "front_metrics_applicable": false,
+      "objective_context_id": "178a7bf947a13fad5bd0a992a97f4d5d16fc3918c3639cdb2cdb9fde14e4b2b3"
+    },
+    {
+      "dataset": "spambase",
+      "seed": 20260820,
+      "fold": 0,
+      "optimization_seed": null,
+      "algorithm": "single_best",
+      "method_name": "Single best classifier",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 2944,
+        "validation": 736,
+        "test": 921
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.04891304347826087,
+          0.2554291149673455,
+          0.09782608695652174
+        ]
+      ],
+      "raw_masks": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.04891304347826087,
+          0.2554291149673455,
+          0.09782608695652174
+        ]
+      ],
+      "path_masks": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "best_mask": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "best_validation_objectives": [
+        0.04891304347826087,
+        0.2554291149673455,
+        0.09782608695652174
+      ],
+      "test_error": 0.05428881650380022,
+      "test_margin_loss": 0.10857763300760044,
+      "selected_count": 1,
+      "evaluation_count": 12,
+      "unique_evaluation_count": 12,
+      "algorithm_runtime_seconds": 0.0026621189899742603,
+      "front_metrics_applicable": false,
+      "objective_context_id": "178a7bf947a13fad5bd0a992a97f4d5d16fc3918c3639cdb2cdb9fde14e4b2b3"
+    },
+    {
+      "dataset": "spambase",
+      "seed": 20260820,
+      "fold": 0,
+      "optimization_seed": null,
+      "algorithm": "greedy_forward",
+      "method_name": "Greedy forward selection without replacement",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 2944,
+        "validation": 736,
+        "test": 921
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.04619565217391304,
+          0.44179964119576076,
+          0.13790760869565216
+        ],
+        [
+          0.04755434782608696,
+          0.319124781347305,
+          0.12681159420289856
+        ],
+        [
+          0.04891304347826087,
+          0.2554291149673455,
+          0.09782608695652174
+        ]
+      ],
+      "raw_masks": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.04891304347826087,
+          0.2554291149673455,
+          0.09782608695652174
+        ],
+        [
+          0.04891304347826087,
+          0.31890425196932903,
+          0.09918478260869565
+        ],
+        [
+          0.04755434782608696,
+          0.319124781347305,
+          0.12681159420289856
+        ],
+        [
+          0.04619565217391304,
+          0.44179964119576076,
+          0.13790760869565216
+        ],
+        [
+          0.04619565217391304,
+          0.6162797443922425,
+          0.18641304347826085
+        ],
+        [
+          0.04891304347826087,
+          0.6165387680560953,
+          0.21603260869565213
+        ],
+        [
+          0.04619565217391304,
+          0.6663630758124365,
+          0.2107919254658385
+        ],
+        [
+          0.04891304347826087,
+          0.6664572951123493,
+          0.20210597826086957
+        ],
+        [
+          0.04619565217391304,
+          0.8802740402241556,
+          0.23037439613526575
+        ],
+        [
+          0.05298913043478261,
+          0.9495998229902683,
+          0.22255434782608693
+        ],
+        [
+          0.05434782608695652,
+          0.9496951109416117,
+          0.21665019762845847
+        ],
+        [
+          0.06114130434782609,
+          1.0,
+          0.2149003623188406
+        ]
+      ],
+      "path_masks": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "best_mask": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "best_validation_objectives": [
+        0.04619565217391304,
+        0.44179964119576076,
+        0.13790760869565216
+      ],
+      "test_error": 0.05754614549402823,
+      "test_margin_loss": 0.1471226927252986,
+      "selected_count": 4,
+      "evaluation_count": 78,
+      "unique_evaluation_count": 78,
+      "algorithm_runtime_seconds": 0.017271299002459273,
+      "front_metrics_applicable": true,
+      "objective_context_id": "178a7bf947a13fad5bd0a992a97f4d5d16fc3918c3639cdb2cdb9fde14e4b2b3"
+    }
+  ],
+  "content_sha256": "9a681fc4fdf7f4c59c813f2f11d170911e7be87249c53808b4d2bf1bc9d4e937",
+  "software_version": "2.0.0.dev0",
+  "verification": {
+    "all_four_prediction_label_hashes_match": true,
+    "historical_front_points_checked": 720,
+    "historical_representative_test_results_match": true,
+    "reused_prediction_cache": false,
+    "prediction_preparation_seconds": 5.126698869004031
+  }
+}

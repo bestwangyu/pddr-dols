@@ -1,0 +1,123 @@
+{
+  "generation_signature": "704dc9400e0ee0abae1a395406cdd013cc7488eaa92ebe5d892c3494604f45fe",
+  "main": {
+    "datasets": 14,
+    "folds_per_dataset": 5,
+    "raw_fold_files": 70,
+    "new_deterministic_records": 210,
+    "historical_algorithm_records_used": 1400,
+    "searches": 1400,
+    "exact_fronts": 70,
+    "verified_fold_files": 70
+  },
+  "points_outside_reference": 0,
+  "domain": {
+    "raw_records": 1540,
+    "searches": 1400,
+    "native_exact_fronts": 140,
+    "native_metric_records": 700,
+    "outer_instances": 70,
+    "algorithms": [
+      "mdep_paper",
+      "pep_paper"
+    ],
+    "all_finite": true
+  },
+  "context_matches": {
+    "four_array_hashes_equal": 70,
+    "classifier_names_equal": 70,
+    "storage_bytes_equal": 70,
+    "inference_seconds_equal": 0,
+    "combined_costs_equal": 0
+  },
+  "successful_injection_events": 21636,
+  "timing_records": 500,
+  "timing_inference": "descriptive fold means only",
+  "bootstrap_samples": 20000,
+  "bootstrap_seed": 20260822,
+  "table6_seed": 20260824,
+  "zero_atol": 1e-12,
+  "dataset_order": [
+    "iris",
+    "wine",
+    "breast_cancer",
+    "banknote",
+    "segment",
+    "dry_bean",
+    "magic",
+    "spambase",
+    "optdigits",
+    "vehicle",
+    "page_blocks",
+    "letter",
+    "semeion",
+    "yeast"
+  ],
+  "main_bootstrap_order": "lexical dataset order for paired tests; dataset_order for percentage reductions",
+  "main_protocol": {
+    "unit_of_inference": "dataset; mean optimizer seeds within fold, then equal means across folds",
+    "test_selection": "validation objectives only; no test-label-based selection or stopping",
+    "front_metrics": "greedy retained path versus historical search fronts; full/single excluded",
+    "normalization": "all compared fronts recomputed in a shared fold context; old reports unchanged",
+    "fixed_bounds": "error in [0,1], full-normalized cost in [0,1], margin loss in [0,2]; no sample-fitted anchors",
+    "statistics": "two-sided exact signed ranks; absolute differences <= 1e-12 excluded, midranks for ties; Holm per metric/cohort/normalization",
+    "bootstrap": "paired dataset percentile bootstrap of mean reference-minus-comparator; 95% CI",
+    "cohorts": "first nine development datasets and five previously unused confirmation datasets are separate; pooled 14 are descriptive/supporting",
+    "independence": "confirmation status is historical; all 14 have now been observed",
+    "resources": "archived additive inference/storage proxies; no new end-to-end latency measurement",
+    "search_budget": "simple methods use 1/12/78 calls, stochastic methods 2000; not an equal-budget search comparison",
+    "runtime": "reported descriptively only; fresh simple caches versus historical shared caches preclude speedup claims",
+    "multiplicity": "normalization sensitivity and subgroup analyses are supporting analyses, not independent replications"
+  },
+  "domain_protocol": {
+    "source": "data/domain_14/raw_data/joint_domain_baseline_extension_14_mdep_fixed_seed_20260820.json",
+    "inference_unit": "dataset; mean of five fold means over five optimizer seeds",
+    "evaluation_counts": {
+      "pep_paper": 1976,
+      "mdep_paper": 2000,
+      "nsga2": 2000,
+      "pddr_local_search_delete_only": 2000
+    },
+    "holm_family": "three methods versus NSGA-II within each downstream metric",
+    "direction": "delta = algorithm - NSGA-II; positive rank effect favors algorithm",
+    "figure3": "NSGA-II minus algorithm; positive favors algorithm; runtime descriptive",
+    "native": {
+      "description": "PEP/MDEP native objective-space analysis against exhaustive non-empty-subset references",
+      "pep_objectives": [
+        "validation_error",
+        "selected_count_fraction"
+      ],
+      "mdep_objectives": [
+        "validation_error",
+        "margin_ratio",
+        "selected_count_fraction"
+      ],
+      "reference_policy": "separate exact native Pareto front for each method and outer fold",
+      "coverage_definition": "fraction of exact points weakly dominated by at least one algorithm point",
+      "normalization": "shared per outer fold between the algorithm front and its native exact front",
+      "cross_space_ranking": false
+    }
+  },
+  "csv_rows": {
+    "table2": 3,
+    "table3": 6,
+    "table4": 14,
+    "figure2": 56,
+    "table5": 4,
+    "table8": 7,
+    "table9": 5,
+    "paired_main": 264,
+    "relative_costs": 8,
+    "dataset_main": 196,
+    "table6": 3,
+    "table7": 3,
+    "figure3": 126,
+    "figure4": 28,
+    "dataset_domain": 56,
+    "paired_domain": 9,
+    "injection_runs": 700,
+    "context_pairs": 70,
+    "timing_folds": 20,
+    "timing_summary": 4
+  }
+}

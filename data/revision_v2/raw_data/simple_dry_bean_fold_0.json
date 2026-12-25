@@ -1,0 +1,614 @@
+{
+  "schema": "pddr-dols-revision-supplement-v1",
+  "signature": "704dc9400e0ee0abae1a395406cdd013cc7488eaa92ebe5d892c3494604f45fe",
+  "records": [
+    {
+      "dataset": "dry_bean",
+      "seed": 20260820,
+      "fold": 0,
+      "optimization_seed": null,
+      "algorithm": "full_ensemble",
+      "method_name": "Full ensemble",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 8710,
+        "validation": 2178,
+        "test": 2723
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.08310376492194674,
+          1.0,
+          0.18112947658402204
+        ]
+      ],
+      "raw_masks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.08310376492194674,
+          1.0,
+          0.18112947658402204
+        ]
+      ],
+      "path_masks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "best_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "best_validation_objectives": [
+        0.08310376492194674,
+        1.0,
+        0.18112947658402204
+      ],
+      "test_error": 0.07601909658464928,
+      "test_margin_loss": 0.17168564083731178,
+      "selected_count": 12,
+      "evaluation_count": 1,
+      "unique_evaluation_count": 1,
+      "algorithm_runtime_seconds": 0.000983645993983373,
+      "front_metrics_applicable": false,
+      "objective_context_id": "d1b58407c4b53355113be0f818dc90bff3ba0bc506cf558349c5035d6f2bd008"
+    },
+    {
+      "dataset": "dry_bean",
+      "seed": 20260820,
+      "fold": 0,
+      "optimization_seed": null,
+      "algorithm": "single_best",
+      "method_name": "Single best classifier",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 8710,
+        "validation": 2178,
+        "test": 2723
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.08034894398530762,
+          8.056857880199406e-05,
+          0.16069788797061524
+        ]
+      ],
+      "raw_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.08034894398530762,
+          8.056857880199406e-05,
+          0.16069788797061524
+        ]
+      ],
+      "path_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "best_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "best_validation_objectives": [
+        0.08034894398530762,
+        8.056857880199406e-05,
+        0.16069788797061524
+      ],
+      "test_error": 0.08079324274697025,
+      "test_margin_loss": 0.1615864854939405,
+      "selected_count": 1,
+      "evaluation_count": 12,
+      "unique_evaluation_count": 12,
+      "algorithm_runtime_seconds": 0.0049599129997659475,
+      "front_metrics_applicable": false,
+      "objective_context_id": "d1b58407c4b53355113be0f818dc90bff3ba0bc506cf558349c5035d6f2bd008"
+    },
+    {
+      "dataset": "dry_bean",
+      "seed": 20260820,
+      "fold": 0,
+      "optimization_seed": null,
+      "algorithm": "greedy_forward",
+      "method_name": "Greedy forward selection without replacement",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 8710,
+        "validation": 2178,
+        "test": 2723
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.07851239669421488,
+          0.2605967977278786,
+          0.17741046831955923
+        ],
+        [
+          0.07943067033976126,
+          0.07510273938762016,
+          0.18013468013468012
+        ],
+        [
+          0.07943067033976126,
+          0.3981041707713409,
+          0.17646158555249464
+        ],
+        [
+          0.07943067033976126,
+          0.398184024247401,
+          0.17591499409681227
+        ],
+        [
+          0.07988980716253444,
+          0.5529694250892181,
+          0.17488011427405367
+        ],
+        [
+          0.08034894398530762,
+          8.056857880199406e-05,
+          0.16069788797061524
+        ],
+        [
+          0.081267217630854,
+          0.07480545763295687,
+          0.1588613406795225
+        ]
+      ],
+      "raw_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.08034894398530762,
+          8.056857880199406e-05,
+          0.16069788797061524
+        ],
+        [
+          0.081267217630854,
+          0.07480545763295687,
+          0.1588613406795225
+        ],
+        [
+          0.07943067033976126,
+          0.07510273938762016,
+          0.18013468013468012
+        ],
+        [
+          0.08080808080808081,
+          0.10963351942852467,
+          0.17837465564738292
+        ],
+        [
+          0.07851239669421488,
+          0.2605967977278786,
+          0.17741046831955923
+        ],
+        [
+          0.07943067033976126,
+          0.3981041707713409,
+          0.17646158555249464
+        ],
+        [
+          0.07943067033976126,
+          0.398184024247401,
+          0.17591499409681227
+        ],
+        [
+          0.08034894398530762,
+          0.43328825789740505,
+          0.17556244260789716
+        ],
+        [
+          0.07988980716253444,
+          0.5529694250892181,
+          0.17488011427405367
+        ],
+        [
+          0.08034894398530762,
+          0.5531472851991435,
+          0.18388429752066116
+        ],
+        [
+          0.08172635445362718,
+          0.6423264348069193,
+          0.1821938392186326
+        ],
+        [
+          0.08310376492194674,
+          1.0,
+          0.18112947658402204
+        ]
+      ],
+      "path_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "best_mask": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "best_validation_objectives": [
+        0.07851239669421488,
+        0.2605967977278786,
+        0.17741046831955923
+      ],
+      "test_error": 0.07418288652221815,
+      "test_margin_loss": 0.16775615130370916,
+      "selected_count": 5,
+      "evaluation_count": 78,
+      "unique_evaluation_count": 78,
+      "algorithm_runtime_seconds": 0.04620018099376466,
+      "front_metrics_applicable": true,
+      "objective_context_id": "d1b58407c4b53355113be0f818dc90bff3ba0bc506cf558349c5035d6f2bd008"
+    }
+  ],
+  "content_sha256": "97fa73abc40f1ad01cd088a5a59bd00ac88cf875776c4cba3631a4fead894254",
+  "software_version": "2.0.0.dev0",
+  "verification": {
+    "all_four_prediction_label_hashes_match": true,
+    "historical_front_points_checked": 813,
+    "historical_representative_test_results_match": true,
+    "reused_prediction_cache": false,
+    "prediction_preparation_seconds": 16.307967974003986
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "signature": "704dc9400e0ee0abae1a395406cdd013cc7488eaa92ebe5d892c3494604f45fe",
+  "protocol": {
+    "schema": "pddr-dols-revision-supplement-v1",
+    "software_version": "2.0.0.dev0",
+    "datasets": [
+      "iris",
+      "wine",
+      "breast_cancer",
+      "banknote",
+      "segment",
+      "dry_bean",
+      "magic",
+      "spambase",
+      "optdigits",
+      "vehicle",
+      "page_blocks",
+      "letter",
+      "semeion",
+      "yeast"
+    ],
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_seed": 20260820,
+    "historical_optimization_seeds": [
+      20260820,
+      20260821,
+      20260822,
+      20260823,
+      20260824
+    ],
+    "outer_splits": 5,
+    "validation_fraction": 0.2,
+    "pool_size": 12,
+    "simple_methods": [
+      "full_ensemble",
+      "single_best",
+      "greedy_forward"
+    ],
+    "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+    "greedy_front": "nondominated retained forward-path points; rejected trials excluded",
+    "deterministic_repetitions": 1,
+    "cost_policy": "reuse historical per-fold vectors only after all four array hashes match",
+    "front_normalization": "shared fold context over all five-seed historical fronts, greedy path front and exact front",
+    "sensitivity_normalization": {
+      "ideal": [
+        0,
+        0,
+        0
+      ],
+      "span": [
+        1,
+        1,
+        2
+      ],
+      "reference_point": [
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    "budget_policy": "natural evaluation counts (1/12/78); not matched to 2000",
+    "source_sha256": {
+      "iris": "0dab711f0c2238c3ba2e78e441fe424d49aff9bcb54a2ee7e6b7e7e026305933",
+      "wine": "b7057c3ad3dc3057f36ff0f2aaf9f6c1801196e18e7cdd79799fb2cbcdf7866d",
+      "breast_cancer": "09c22dcde12284b3890cf168b3db0e6f94ccb570c8aa710567cc735461931a0a",
+      "banknote": "d52c6c4354cac107e5b8a1a9ffda5c9fb02151f3e3e74cdf07bc3b271a1c6c58",
+      "segment": "66e9e67a2a3a178fe628fa4e8e7ba5cb576e8069d10000a0fb924111e7eb74a3",
+      "dry_bean": "b2e9fc115cf670879d99d8517738d600129a8c0c01616f9ac93bb68957934b01",
+      "magic": "951740a096675fa78cce8d424c977757f21c8b3d3cd53d5d5778addc553be672",
+      "spambase": "74050f75d71be6f9decf4c488752a5ae518ff74a8a2647708622b3bf3e4f2c23",
+      "optdigits": "07e4df308d5076007955d50c76a6f04c62e934e7102ba60ae5042a794b120f83",
+      "vehicle": "2598105752da1d75c5d0bf1ab08275117c913af3757a1f6b479b8a1de2d6ded2",
+      "page_blocks": "831e95cc005293247918a1a8e2a0be831043a5a5da7333e24831259c14379ba4",
+      "letter": "77464cb5257c8ae8b4cad33bd3e2dee39ae2fececa6a8625ed994f56abc1f1bc",
+      "semeion": "e72b9cc8db2a545e3a6b49d10c11000f80b5009005d38ce7fbd88c4135219d3d",
+      "yeast": "df535e0772b98cde6f14dbde25b8a268f6710a2905bd26fe44354d8e3816b40c"
+    },
+    "code_sha256": {
+      "code/analyze_domain_baseline_statistics.py": "09f04154b0f9193fa9d5c21e61d6c365ca2b02b7899bb78b49b8303330b352a3",
+      "code/analyze_moead_baseline.py": "ea64ab4bb41680b9d784b68a98f2d3dd45938042ab293e607259940a1e952c72",
+      "code/analyze_native_exact.py": "2f48ce6f8d89778a18af92af0ca08ff018acfd412e4a767a2029ca323de885fa",
+      "code/analyze_revision_v2.py": "080ffb80c2a4df09714cc6690f7b7d78e4cb997f6851e3434b3d95d04a3951bd",
+      "code/batch_runner.py": "777570b6efcc10a60093e772844cf494ebbf52ecfaa19fcc584777c77d7bfebf",
+      "code/classifier_pool.py": "03d842c6599271485b7d5aa69fe5fd2e393491d9bcf8b58c870b6a22720b5e3e",
+      "code/compute_unified_metrics.py": "1f115d7464e72ce79a8ef993bc105eb1b10ffaf872d5a3cc1a29f7213906c113",
+      "code/da_pddr_ep.py": "648e10bfe91289c80b74ef04274d2a6485e4af5d66ebddb1a8d2486a7b7ce2a8",
+      "code/data_loader.py": "20a586c5a4b57de9a827d1a901435b98a92593bbf4415a211303c3a21c47ddf9",
+      "code/domain_baselines.py": "66d360f3533035cd645a4a7eb5950671c6ac1550f1aebd3fb6f0d344b6fde908",
+      "code/ensemble_problem.py": "f0a07f0d5fb57097c0524b868b62ea3480a54782d2f5752fcbd3e6cf9fb2acee",
+      "code/ensemble_pruning.py": "eb0e5fe41b4cdf5b885e13c8e4fce76059b7816c3a952888db68b0d91acce88d",
+      "code/exact_pareto.py": "339e298b906855bc61955824e70feddf196e4929a6263a7f09e4f22f145907b1",
+      "code/fair_baselines.py": "85e10d1a938c4f348be8523810ba3f973047c57e4b36d0765183806740ea07fe",
+      "code/mdep_paper.py": "5fba337671a0be30afbeec9fbfcefdbaa043d67c31e54a9455126b67d51443ac",
+      "code/merge_joint_json.py": "9c8cb570a005d8f124012ba4e744fc126b2cbec25cc5d8b0f2e74492cf2cab62",
+      "code/metrics.py": "ac3d837b8dc571c5bf0d7632645835c47061f97260a48bd22026c36a196a32ec",
+      "code/native_exact_pareto.py": "03a6beb0fd1ec441505915f0bdfe1ef0b2911a29254900a1e513d06a92e12e4d",
+      "code/pddr_algorithm.py": "43b2db44bbe08bbed29422cc69329960bb00c7060561fe0b0fde0efeeb2822f2",
+      "code/pddr_local_search.py": "808386f1cee9069c453294fde0999d2885de3d7f015a030dcb10867ebeba6c5d",
+      "code/pddr_survival.py": "efe1a10d1a643bb8ba3b3fd1ec9c6e391a5623fb1c77061b78a8dc1a1104ca5c",
+      "code/pddrff.py": "c2ea7550684c29e7efafee48bd2098dca6a951adf2919ad86173272810b40cec",
+      "code/pep_paper.py": "75886bbef0504ee5dd31f45009c8e07c85756920080e95bed2e71466f9fa8333",
+      "code/rank_pddr_survival.py": "7826390d7dd93194693d846eb35d5dd08f91f5f03091959520f2d9d20fe7da8f",
+      "code/revision_v2_common.py": "e704d02e105fd8f08f5492066df84ece69caeebdab9732429ded42a7a9b3ba97",
+      "code/run_batch.py": "4e6a1d58c6615a96f5474847c79f2d71ef7cd3a9aaa939108aaf1e4fba47c922",
+      "code/run_native_exact_joint.py": "876b0bdf0364f08c7cf348f157165674afa3deb27d233c5ca158874612a5a972",
+      "code/run_revision_v2.py": "7a00c99d909e4c63eb169779334ab30d453250019a9cc2895cca5381e2e4137d",
+      "code/simple_baselines.py": "a330d7be55dc99ae6f44632e6ba92db81af594ae7b3ef2ee443833129c68ff8e",
+      "code/statistics_analysis.py": "16b292578ea8687886a69f6e70ba87cb0978366e73494c36dac78e15b81badc0",
+      "code/validate_p0_protocol.py": "bc6d53eb4a50c633c77ee269b1b89e14c8983713e5048557d60c9a23a823ff29",
+      "VERSION": "53b420881fc64b6482d8a9c88079d1a514b4fadd2fff71c19731515ad73d79cb",
+      "requirements.txt": "18ed6b8e812d5bd596fd54a6c3b772a04a5fc73db4f01d98d0097c608fc0d033",
+      "scripts/run_revision_v2.sh": "de609e34cc91182195a71cd0331cfcc364440c8a03e9835fc41e4bc91bd2a41c"
+    },
+    "runtime_versions": {
+      "python": "3.10.18",
+      "numpy": "1.26.4",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.5.2",
+      "pymoo": "0.6.1",
+      "ucimlrepo": "0.0.7"
+    }
+  }
+}

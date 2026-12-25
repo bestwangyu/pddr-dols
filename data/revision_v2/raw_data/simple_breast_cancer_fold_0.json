@@ -1,0 +1,519 @@
+{
+  "schema": "pddr-dols-revision-supplement-v1",
+  "signature": "704dc9400e0ee0abae1a395406cdd013cc7488eaa92ebe5d892c3494604f45fe",
+  "records": [
+    {
+      "dataset": "breast_cancer",
+      "seed": 20260820,
+      "fold": 0,
+      "optimization_seed": null,
+      "algorithm": "full_ensemble",
+      "method_name": "Full ensemble",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 364,
+        "validation": 91,
+        "test": 114
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.03296703296703297,
+          1.0,
+          0.14102564102564108
+        ]
+      ],
+      "raw_masks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.03296703296703297,
+          1.0,
+          0.14102564102564108
+        ]
+      ],
+      "path_masks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "best_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "best_validation_objectives": [
+        0.03296703296703297,
+        1.0,
+        0.14102564102564108
+      ],
+      "test_error": 0.02631578947368421,
+      "test_margin_loss": 0.13742690058479534,
+      "selected_count": 12,
+      "evaluation_count": 1,
+      "unique_evaluation_count": 1,
+      "algorithm_runtime_seconds": 0.0003291140019427985,
+      "front_metrics_applicable": false,
+      "objective_context_id": "cc57ba6fdd061e669e4478e4389d5a58fcd30e76de5b610413f48ee5059e30fb"
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 20260820,
+      "fold": 0,
+      "optimization_seed": null,
+      "algorithm": "single_best",
+      "method_name": "Single best classifier",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 364,
+        "validation": 91,
+        "test": 114
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.01098901098901099,
+          0.0026747623329143066,
+          0.02197802197802198
+        ]
+      ],
+      "raw_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.01098901098901099,
+          0.0026747623329143066,
+          0.02197802197802198
+        ]
+      ],
+      "path_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "best_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "best_validation_objectives": [
+        0.01098901098901099,
+        0.0026747623329143066,
+        0.02197802197802198
+      ],
+      "test_error": 0.02631578947368421,
+      "test_margin_loss": 0.05263157894736842,
+      "selected_count": 1,
+      "evaluation_count": 12,
+      "unique_evaluation_count": 12,
+      "algorithm_runtime_seconds": 0.0017297419981332496,
+      "front_metrics_applicable": false,
+      "objective_context_id": "cc57ba6fdd061e669e4478e4389d5a58fcd30e76de5b610413f48ee5059e30fb"
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 20260820,
+      "fold": 0,
+      "optimization_seed": null,
+      "algorithm": "greedy_forward",
+      "method_name": "Greedy forward selection without replacement",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 364,
+        "validation": 91,
+        "test": 114
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.0,
+          0.12691554268422,
+          0.043956043956043966
+        ],
+        [
+          0.01098901098901099,
+          0.0026747623329143066,
+          0.02197802197802198
+        ]
+      ],
+      "raw_masks": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.01098901098901099,
+          0.0026747623329143066,
+          0.02197802197802198
+        ],
+        [
+          0.01098901098901099,
+          0.00539174824568313,
+          0.04395604395604396
+        ],
+        [
+          0.0,
+          0.12691554268422,
+          0.043956043956043966
+        ],
+        [
+          0.0,
+          0.1330403257395521,
+          0.054945054945054944
+        ],
+        [
+          0.01098901098901099,
+          0.13682655890220322,
+          0.0879120879120879
+        ],
+        [
+          0.0,
+          0.19246560354474382,
+          0.08424908424908424
+        ],
+        [
+          0.01098901098901099,
+          0.6425972424906604,
+          0.08163265306122451
+        ],
+        [
+          0.0,
+          0.6770233078280603,
+          0.07967032967032966
+        ],
+        [
+          0.03296703296703297,
+          0.732648572748103,
+          0.08302808302808305
+        ],
+        [
+          0.03296703296703297,
+          0.7895310140527371,
+          0.08351648351648351
+        ],
+        [
+          0.03296703296703297,
+          0.8742127647347844,
+          0.08591408591408592
+        ],
+        [
+          0.03296703296703297,
+          1.0,
+          0.14102564102564108
+        ]
+      ],
+      "path_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "best_mask": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "best_validation_objectives": [
+        0.0,
+        0.12691554268422,
+        0.043956043956043966
+      ],
+      "test_error": 0.017543859649122806,
+      "test_margin_loss": 0.06432748538011697,
+      "selected_count": 3,
+      "evaluation_count": 78,
+      "unique_evaluation_count": 78,
+      "algorithm_runtime_seconds": 0.01111476100049913,
+      "front_metrics_applicable": true,
+      "objective_context_id": "cc57ba6fdd061e669e4478e4389d5a58fcd30e76de5b610413f48ee5059e30fb"
+    }
+  ],
+  "content_sha256": "8935ba7178bb250709b13673946891f94a163b66832fbbd299e7fd9fb848b195",
+  "software_version": "2.0.0.dev0",
+  "verification": {
+    "all_four_prediction_label_hashes_match": true,
+    "historical_front_points_checked": 788,
+    "historical_representative_test_results_match": true,
+    "reused_prediction_cache": false,
+    "prediction_preparation_seconds": 0.5261747329932405
+  }
+}

@@ -1,0 +1,3502 @@
+[
+  {
+    "dataset": "iris",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.003429859985477718,
+      0.0
+    ],
+    "nadir": [
+      0.0,
+      0.003429859985477718,
+      0.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "iris",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "iris",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0033982825279567346,
+      0.0
+    ],
+    "nadir": [
+      0.0,
+      0.0033982825279567346,
+      0.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "iris",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "iris",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0052917785802820624,
+      0.0
+    ],
+    "nadir": [
+      0.08333333333333333,
+      0.01620198296240558,
+      0.16666666666666666
+    ],
+    "span": [
+      0.08333333333333333,
+      0.010910204382123517,
+      0.16666666666666666
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "iris",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "iris",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.003600340215444066,
+      0.0
+    ],
+    "nadir": [
+      0.08333333333333333,
+      0.008528125526313182,
+      0.16666666666666666
+    ],
+    "span": [
+      0.08333333333333333,
+      0.004927785310869116,
+      0.16666666666666666
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "iris",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "iris",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0036165346654966823,
+      0.0
+    ],
+    "nadir": [
+      0.0,
+      0.0036165346654966823,
+      0.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "iris",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.003569304777914164,
+      0.0
+    ],
+    "nadir": [
+      0.0,
+      0.003569304777914164,
+      0.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0033972070843060103,
+      0.0
+    ],
+    "nadir": [
+      0.0,
+      0.0033972070843060103,
+      0.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0034948332758723173,
+      0.0
+    ],
+    "nadir": [
+      0.034482758620689655,
+      0.017057787637171848,
+      0.06896551724137931
+    ],
+    "span": [
+      0.034482758620689655,
+      0.01356295436129953,
+      0.06896551724137931
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0033010799320856887,
+      0.0
+    ],
+    "nadir": [
+      0.0,
+      0.0033010799320856887,
+      0.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.003399414521859847,
+      0.0
+    ],
+    "nadir": [
+      0.0,
+      0.003399414521859847,
+      0.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "wine",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0026747623329143066,
+      0.02197802197802198
+    ],
+    "nadir": [
+      0.01098901098901099,
+      0.1586246221088511,
+      0.054945054945054944
+    ],
+    "span": [
+      0.01098901098901099,
+      0.15594985977593678,
+      0.03296703296703296
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0026753189547644774,
+      0.0
+    ],
+    "nadir": [
+      0.04395604395604396,
+      0.08900464709350378,
+      0.09523809523809525
+    ],
+    "span": [
+      0.04395604395604396,
+      0.08632932813873931,
+      0.09523809523809525
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.01098901098901099,
+      0.002577597641866807,
+      0.04395604395604396
+    ],
+    "nadir": [
+      0.02197802197802198,
+      0.005254286062327476,
+      0.04395604395604396
+    ],
+    "span": [
+      0.01098901098901099,
+      0.002676688420460669,
+      1.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0026150668948955102,
+      0.02197802197802198
+    ],
+    "nadir": [
+      0.01098901098901099,
+      0.005334427955469084,
+      0.02197802197802198
+    ],
+    "span": [
+      0.01098901098901099,
+      0.002719361060573574,
+      1.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0024235672826579593,
+      0.021739130434782608
+    ],
+    "nadir": [
+      0.03260869565217391,
+      0.17502015635357696,
+      0.06521739130434782
+    ],
+    "span": [
+      0.03260869565217391,
+      0.172596589070919,
+      0.043478260869565216
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "breast_cancer",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0013349218954153933,
+      0.0
+    ],
+    "nadir": [
+      0.01818181818181818,
+      0.025875480291526788,
+      0.03636363636363636
+    ],
+    "span": [
+      0.01818181818181818,
+      0.024540558396111394,
+      0.03636363636363636
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.001713309669232659,
+      0.0
+    ],
+    "nadir": [
+      0.01818181818181818,
+      0.0022506322108417575,
+      0.03636363636363636
+    ],
+    "span": [
+      0.01818181818181818,
+      0.0005373225416090985,
+      0.03636363636363636
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0012897516045443042,
+      0.0
+    ],
+    "nadir": [
+      0.02727272727272727,
+      0.035528221984221835,
+      0.05454545454545454
+    ],
+    "span": [
+      0.02727272727272727,
+      0.03423847037967753,
+      0.05454545454545454
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0012991611405514692,
+      0.0
+    ],
+    "nadir": [
+      0.022727272727272728,
+      0.009773259671348658,
+      0.045454545454545456
+    ],
+    "span": [
+      0.022727272727272728,
+      0.008474098530797189,
+      0.045454545454545456
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0,
+      0.0012433369911688556,
+      0.0
+    ],
+    "nadir": [
+      0.02727272727272727,
+      0.13902277311817696,
+      0.05454545454545454
+    ],
+    "span": [
+      0.02727272727272727,
+      0.1377794361270081,
+      0.05454545454545454
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "banknote",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.005405405405405406,
+      0.0006141490896002997,
+      0.010810810810810811
+    ],
+    "nadir": [
+      0.06486486486486487,
+      0.5265834575864052,
+      0.1882882882882883
+    ],
+    "span": [
+      0.05945945945945946,
+      0.5259693084968049,
+      0.1774774774774775
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.016216216216216217,
+      0.000615962781285557,
+      0.03783783783783784
+    ],
+    "nadir": [
+      0.15945945945945947,
+      0.5604571819886045,
+      0.21216216216216216
+    ],
+    "span": [
+      0.14324324324324325,
+      0.559841219207319,
+      0.17432432432432432
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.013513513513513514,
+      0.0005900594905844059,
+      0.02702702702702703
+    ],
+    "nadir": [
+      0.16756756756756758,
+      0.5255914089333995,
+      0.24594594594594596
+    ],
+    "span": [
+      0.15405405405405406,
+      0.5250013494428151,
+      0.21891891891891893
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.021621621621621623,
+      0.0006135409211365285,
+      0.05945945945945946
+    ],
+    "nadir": [
+      0.05945945945945946,
+      0.46284396460636407,
+      0.11891891891891893
+    ],
+    "span": [
+      0.03783783783783784,
+      0.46223042368522754,
+      0.05945945945945946
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.002702702702702703,
+      0.0006100996641550695,
+      0.005405405405405406
+    ],
+    "nadir": [
+      0.17027027027027028,
+      0.5282332507731866,
+      0.34054054054054056
+    ],
+    "span": [
+      0.16756756756756758,
+      0.5276231511090316,
+      0.33513513513513515
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "segment",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.07713498622589532,
+      7.985347606008408e-05,
+      0.1588613406795225
+    ],
+    "nadir": [
+      0.09044995408631772,
+      0.8101288237766299,
+      0.20079583715947355
+    ],
+    "span": [
+      0.013314967860422397,
+      0.8100489703005698,
+      0.04193449647995104
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.06473829201101929,
+      7.13103230643803e-05,
+      0.13590449954086317
+    ],
+    "nadir": [
+      0.09641873278236915,
+      0.3978607894576815,
+      0.19559228650137742
+    ],
+    "span": [
+      0.03168044077134986,
+      0.3977894791346171,
+      0.059687786960514244
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.06014692378328742,
+      7.135969206653943e-05,
+      0.1258034894398531
+    ],
+    "nadir": [
+      0.08080808080808081,
+      0.7438240261890865,
+      0.17401285583103765
+    ],
+    "span": [
+      0.020661157024793396,
+      0.74375266649702,
+      0.04820936639118456
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.06382001836547291,
+      7.05525610622508e-05,
+      0.13957759412304868
+    ],
+    "nadir": [
+      0.1046831955922865,
+      0.8625291563767219,
+      0.209366391184573
+    ],
+    "span": [
+      0.040863177226813596,
+      0.8624586038156596,
+      0.06978879706152433
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.06611570247933884,
+      7.146209946525996e-05,
+      0.1423324150596878
+    ],
+    "nadir": [
+      0.07529843893480258,
+      0.9653243237681255,
+      0.18013468013468015
+    ],
+    "span": [
+      0.009182736455463733,
+      0.9652528616686602,
+      0.03780226507499235
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "dry_bean",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.11399474375821288,
+      1.6972371409183207e-05,
+      0.22996057818659657
+    ],
+    "nadir": [
+      0.24178712220762155,
+      0.8120498447122312,
+      0.48390275952693823
+    ],
+    "span": [
+      0.12779237844940866,
+      0.812032872340822,
+      0.25394218134034163
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.1228646517739816,
+      1.8477850845485003e-05,
+      0.24704336399474375
+    ],
+    "nadir": [
+      0.26609724047306177,
+      0.8109841508946757,
+      0.5321944809461235
+    ],
+    "span": [
+      0.14323258869908018,
+      0.8109656730438302,
+      0.2851511169513798
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.11925098554533509,
+      1.7940870909823175e-05,
+      0.23850197109067017
+    ],
+    "nadir": [
+      0.2049934296977661,
+      0.5488078074045417,
+      0.4399912395970214
+    ],
+    "span": [
+      0.08574244415243101,
+      0.5487898665336319,
+      0.20148926850635124
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.11925098554533509,
+      1.782238101824608e-05,
+      0.23915900131406045
+    ],
+    "nadir": [
+      0.2145203679369251,
+      0.5469874943513453,
+      0.4290407358738502
+    ],
+    "span": [
+      0.09526938239159002,
+      0.5469696719703271,
+      0.18988173455978977
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.1307490144546649,
+      1.8528361548887437e-05,
+      0.2614980289093298
+    ],
+    "nadir": [
+      0.20795006570302235,
+      0.8097416944758848,
+      0.44568550153307057
+    ],
+    "span": [
+      0.07720105124835744,
+      0.8097231661143359,
+      0.18418747262374074
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "magic",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.04619565217391304,
+      9.421929991271076e-05,
+      0.09782608695652174
+    ],
+    "nadir": [
+      0.07880434782608696,
+      0.6661982714484964,
+      0.25271739130434784
+    ],
+    "span": [
+      0.03260869565217392,
+      0.6661040521485837,
+      0.1548913043478261
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.04341926729986431,
+      0.00010195521993274554,
+      0.08683853459972862
+    ],
+    "nadir": [
+      0.10854816824966079,
+      0.4931418668182387,
+      0.25780189959294436
+    ],
+    "span": [
+      0.06512890094979648,
+      0.49303991159830596,
+      0.17096336499321574
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.04613297150610583,
+      9.272712232144419e-05,
+      0.09769335142469471
+    ],
+    "nadir": [
+      0.09090909090909091,
+      0.5650819973177199,
+      0.23202170963364993
+    ],
+    "span": [
+      0.04477611940298508,
+      0.5649892701953985,
+      0.13432835820895522
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0407055630936228,
+      8.713250470357321e-05,
+      0.08955223880597014
+    ],
+    "nadir": [
+      0.1044776119402985,
+      0.7749163111594144,
+      0.23744911804613297
+    ],
+    "span": [
+      0.0637720488466757,
+      0.7748291786547108,
+      0.14789687924016282
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.036635006784260515,
+      9.133877534915094e-05,
+      0.09226594301221167
+    ],
+    "nadir": [
+      0.11397557666214382,
+      0.5144222263760037,
+      0.24559023066485752
+    ],
+    "span": [
+      0.0773405698778833,
+      0.5143308876006545,
+      0.15332428765264586
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "spambase",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.011111111111111112,
+      0.00014459835743314798,
+      0.03111111111111111
+    ],
+    "nadir": [
+      0.24555555555555555,
+      0.5960209255996642,
+      0.3572222222222222
+    ],
+    "span": [
+      0.23444444444444446,
+      0.595876327242231,
+      0.32611111111111113
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.014444444444444444,
+      0.00014090529920121316,
+      0.03777777777777778
+    ],
+    "nadir": [
+      0.35333333333333333,
+      0.9676192515688784,
+      0.7066666666666667
+    ],
+    "span": [
+      0.3388888888888889,
+      0.9674783462696772,
+      0.6688888888888889
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.008888888888888889,
+      0.00013594177381013334,
+      0.028333333333333332
+    ],
+    "nadir": [
+      0.09777777777777778,
+      0.7907507796346828,
+      0.45416666666666666
+    ],
+    "span": [
+      0.08888888888888889,
+      0.7906148378608726,
+      0.42583333333333334
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.01,
+      0.00014082561096022614,
+      0.024444444444444446
+    ],
+    "nadir": [
+      0.04,
+      0.594997907525165,
+      0.3169444444444444
+    ],
+    "span": [
+      0.03,
+      0.5948570819142048,
+      0.2925
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0033333333333333335,
+      0.00014116861474393629,
+      0.015555555555555555
+    ],
+    "nadir": [
+      0.21555555555555556,
+      0.3895128622492847,
+      0.3622222222222222
+    ],
+    "span": [
+      0.21222222222222223,
+      0.38937169363454077,
+      0.3466666666666667
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "optdigits",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.15441176470588236,
+      0.001253654707913517,
+      0.35294117647058826
+    ],
+    "nadir": [
+      0.3014705882352941,
+      0.06548296307567475,
+      0.6029411764705882
+    ],
+    "span": [
+      0.14705882352941174,
+      0.06422930836776124,
+      0.24999999999999994
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.14705882352941177,
+      0.0012589262428789225,
+      0.3382352941176471
+    ],
+    "nadir": [
+      0.25,
+      0.5732109258520327,
+      0.6139705882352942
+    ],
+    "span": [
+      0.10294117647058823,
+      0.5719519996091538,
+      0.2757352941176471
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.13970588235294118,
+      0.0012398590164906128,
+      0.35294117647058826
+    ],
+    "nadir": [
+      0.2647058823529412,
+      0.1944372735577748,
+      0.5759803921568628
+    ],
+    "span": [
+      0.125,
+      0.19319741454128417,
+      0.22303921568627455
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.20588235294117646,
+      0.0012747151403827788,
+      0.4117647058823529
+    ],
+    "nadir": [
+      0.27205882352941174,
+      0.06605134231301313,
+      0.6838235294117647
+    ],
+    "span": [
+      0.06617647058823528,
+      0.06477662717263034,
+      0.2720588235294118
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.18382352941176472,
+      0.0012700116095660011,
+      0.39705882352941174
+    ],
+    "nadir": [
+      0.22058823529411764,
+      0.08566493026762054,
+      0.4573529411764706
+    ],
+    "span": [
+      0.03676470588235292,
+      0.08439491865805454,
+      0.06029411764705883
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "vehicle",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0228310502283105,
+      0.0002948977996103882,
+      0.04794520547945205
+    ],
+    "nadir": [
+      0.0410958904109589,
+      0.45697498576366447,
+      0.07990867579908675
+    ],
+    "span": [
+      0.0182648401826484,
+      0.45668008796405407,
+      0.0319634703196347
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.026255707762557076,
+      0.00030723341944423435,
+      0.0593607305936073
+    ],
+    "nadir": [
+      0.05251141552511415,
+      0.6698413850307686,
+      0.20034246575342465
+    ],
+    "span": [
+      0.026255707762557076,
+      0.6695341516113243,
+      0.14098173515981735
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.028538812785388126,
+      0.00030407580148454703,
+      0.06335616438356165
+    ],
+    "nadir": [
+      0.0410958904109589,
+      0.6246919000892612,
+      0.10121765601217657
+    ],
+    "span": [
+      0.012557077625570776,
+      0.6243878242877767,
+      0.03786149162861492
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.021689497716894976,
+      0.0003037850752748842,
+      0.04509132420091324
+    ],
+    "nadir": [
+      0.04680365296803653,
+      0.4514343844780126,
+      0.10312024353120244
+    ],
+    "span": [
+      0.02511415525114155,
+      0.4511305994027377,
+      0.058028919330289204
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.021689497716894976,
+      0.0003160440885127527,
+      0.045662100456621
+    ],
+    "nadir": [
+      0.0547945205479452,
+      0.5098497617730027,
+      0.1338470319634703
+    ],
+    "span": [
+      0.033105022831050226,
+      0.50953371768449,
+      0.0881849315068493
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "page_blocks",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.031875,
+      2.443521810023708e-05,
+      0.06375
+    ],
+    "nadir": [
+      0.5153125,
+      0.7117908388693223,
+      0.78265625
+    ],
+    "span": [
+      0.48343749999999996,
+      0.711766403651222,
+      0.7189062500000001
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.029375,
+      2.2828638966080288e-05,
+      0.0625
+    ],
+    "nadir": [
+      0.2325,
+      0.7126792980186574,
+      0.458125
+    ],
+    "span": [
+      0.203125,
+      0.7126564693796913,
+      0.395625
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0340625,
+      2.3262198190597402e-05,
+      0.070625
+    ],
+    "nadir": [
+      0.22625,
+      0.71177232351219,
+      0.535
+    ],
+    "span": [
+      0.1921875,
+      0.7117490613139994,
+      0.46437500000000004
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.029375,
+      2.4176599217572144e-05,
+      0.060625
+    ],
+    "nadir": [
+      0.2453125,
+      0.8449239322089154,
+      0.5629166666666667
+    ],
+    "span": [
+      0.2159375,
+      0.8448997556096978,
+      0.5022916666666667
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.02875,
+      2.339613860325758e-05,
+      0.0575
+    ],
+    "nadir": [
+      0.3028125,
+      0.712414758827672,
+      0.6713541666666667
+    ],
+    "span": [
+      0.2740625,
+      0.7123913626890688,
+      0.6138541666666667
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "letter",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.03529411764705882,
+      0.0005665400307560902,
+      0.08627450980392157
+    ],
+    "nadir": [
+      0.37254901960784315,
+      0.5097291727502661,
+      0.7450980392156863
+    ],
+    "span": [
+      0.33725490196078434,
+      0.50916263271951,
+      0.6588235294117647
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.054901960784313725,
+      0.0005513584379176237,
+      0.13529411764705881
+    ],
+    "nadir": [
+      0.4392156862745098,
+      0.44258996119233546,
+      0.8784313725490196
+    ],
+    "span": [
+      0.38431372549019605,
+      0.4420386027544178,
+      0.7431372549019608
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.0392156862745098,
+      0.000540227131974935,
+      0.09411764705882353
+    ],
+    "nadir": [
+      0.4235294117647059,
+      0.6519089805880183,
+      0.8470588235294118
+    ],
+    "span": [
+      0.38431372549019605,
+      0.6513687534560434,
+      0.7529411764705882
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.03529411764705882,
+      0.0005759929495502458,
+      0.09411764705882353
+    ],
+    "nadir": [
+      0.3764705882352941,
+      0.4560227110085322,
+      0.7529411764705882
+    ],
+    "span": [
+      0.3411764705882353,
+      0.45544671805898196,
+      0.6588235294117647
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.03529411764705882,
+      0.0005987658293809155,
+      0.09411764705882353
+    ],
+    "nadir": [
+      0.2901960784313726,
+      0.5042885003325771,
+      0.5647058823529412
+    ],
+    "span": [
+      0.25490196078431376,
+      0.5036897345031962,
+      0.47058823529411764
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "semeion",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 0,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.33613445378151263,
+      0.0005312697558612037,
+      0.7016806722689075
+    ],
+    "nadir": [
+      0.40756302521008403,
+      0.9992527549465156,
+      1.1029411764705883
+    ],
+    "span": [
+      0.0714285714285714,
+      0.9987214851906544,
+      0.4012605042016808
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 0,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 1,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.35294117647058826,
+      0.0004396858110501858,
+      0.7331932773109243
+    ],
+    "nadir": [
+      0.3949579831932773,
+      0.774550292971499,
+      0.9296218487394958
+    ],
+    "span": [
+      0.04201680672268904,
+      0.7741106071604489,
+      0.1964285714285715
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 1,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 2,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.38235294117647056,
+      0.0004390636949588888,
+      0.7899159663865546
+    ],
+    "nadir": [
+      0.49159663865546216,
+      0.7999574980560434,
+      1.0987394957983194
+    ],
+    "span": [
+      0.1092436974789916,
+      0.7995184343610845,
+      0.30882352941176483
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 2,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 3,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.3865546218487395,
+      0.00043305061339424423,
+      0.8067226890756303
+    ],
+    "nadir": [
+      0.4327731092436975,
+      0.7745976567339874,
+      0.9607843137254902
+    ],
+    "span": [
+      0.046218487394957986,
+      0.7741646061205931,
+      0.15406162464985995
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 3,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 4,
+    "normalization": "shared_fold_fronts",
+    "ideal": [
+      0.40756302521008403,
+      0.0004165733367964152,
+      0.8298319327731093
+    ],
+    "nadir": [
+      0.46638655462184875,
+      0.6251544758937186,
+      0.9831932773109243
+    ],
+    "span": [
+      0.05882352941176472,
+      0.6247379025569222,
+      0.15336134453781503
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "dataset": "yeast",
+    "fold": 4,
+    "normalization": "fixed_objective_bounds",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "span": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "reference_point": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  }
+]

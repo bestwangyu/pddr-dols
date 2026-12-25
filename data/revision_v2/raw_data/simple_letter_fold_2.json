@@ -1,0 +1,519 @@
+{
+  "schema": "pddr-dols-revision-supplement-v1",
+  "signature": "704dc9400e0ee0abae1a395406cdd013cc7488eaa92ebe5d892c3494604f45fe",
+  "records": [
+    {
+      "dataset": "letter",
+      "seed": 20260820,
+      "fold": 2,
+      "optimization_seed": null,
+      "algorithm": "full_ensemble",
+      "method_name": "Full ensemble",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 12800,
+        "validation": 3200,
+        "test": 4000
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.056875,
+          1.0,
+          0.2911979166666667
+        ]
+      ],
+      "raw_masks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.056875,
+          1.0,
+          0.2911979166666667
+        ]
+      ],
+      "path_masks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "best_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "best_validation_objectives": [
+        0.056875,
+        1.0,
+        0.2911979166666667
+      ],
+      "test_error": 0.05625,
+      "test_margin_loss": 0.29654166666666676,
+      "selected_count": 12,
+      "evaluation_count": 1,
+      "unique_evaluation_count": 1,
+      "algorithm_runtime_seconds": 0.0042555819964036345,
+      "front_metrics_applicable": false,
+      "objective_context_id": "69e028bdb51b29d446bd124681ee897aa90b7abd284ca06143345dd9566ec326"
+    },
+    {
+      "dataset": "letter",
+      "seed": 20260820,
+      "fold": 2,
+      "optimization_seed": null,
+      "algorithm": "single_best",
+      "method_name": "Single best classifier",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 12800,
+        "validation": 3200,
+        "test": 4000
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.0353125,
+          0.08274924866012777,
+          0.070625
+        ]
+      ],
+      "raw_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.0353125,
+          0.08274924866012777,
+          0.070625
+        ]
+      ],
+      "path_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "best_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "best_validation_objectives": [
+        0.0353125,
+        0.08274924866012777,
+        0.070625
+      ],
+      "test_error": 0.031,
+      "test_margin_loss": 0.062,
+      "selected_count": 1,
+      "evaluation_count": 12,
+      "unique_evaluation_count": 12,
+      "algorithm_runtime_seconds": 0.016059775007306598,
+      "front_metrics_applicable": false,
+      "objective_context_id": "69e028bdb51b29d446bd124681ee897aa90b7abd284ca06143345dd9566ec326"
+    },
+    {
+      "dataset": "letter",
+      "seed": 20260820,
+      "fold": 2,
+      "optimization_seed": null,
+      "algorithm": "greedy_forward",
+      "method_name": "Greedy forward selection without replacement",
+      "algorithm_parameters": {
+        "selection_rule": "validation error, normalized cost, margin loss, then classifier indices",
+        "replacement": false,
+        "deterministic": true
+      },
+      "split_sizes": {
+        "train": 12800,
+        "validation": 3200,
+        "test": 4000
+      },
+      "n_objectives": 3,
+      "raw_front": [
+        [
+          0.0340625,
+          0.6080255696083398,
+          0.09114583333333334
+        ],
+        [
+          0.0353125,
+          0.08274924866012777,
+          0.070625
+        ]
+      ],
+      "raw_masks": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "path_objectives": [
+        [
+          0.0353125,
+          0.08274924866012777,
+          0.070625
+        ],
+        [
+          0.0421875,
+          0.46241975871663915,
+          0.07640625
+        ],
+        [
+          0.0340625,
+          0.6080255696083398,
+          0.09114583333333334
+        ],
+        [
+          0.03625,
+          0.6167766292440814,
+          0.097578125
+        ],
+        [
+          0.0365625,
+          0.71177232351219,
+          0.0959375
+        ],
+        [
+          0.0378125,
+          0.8444696541562025,
+          0.12828125
+        ],
+        [
+          0.038125,
+          0.8445207751019455,
+          0.2644642857142857
+        ],
+        [
+          0.04125,
+          0.844544037300136,
+          0.27359375
+        ],
+        [
+          0.0421875,
+          0.8534958728790156,
+          0.2571875
+        ],
+        [
+          0.0465625,
+          0.8537080362362082,
+          0.2828125
+        ],
+        [
+          0.05,
+          0.8537373902665615,
+          0.2941761363636364
+        ],
+        [
+          0.056875,
+          1.0,
+          0.2911979166666667
+        ]
+      ],
+      "path_masks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "best_mask": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "best_validation_objectives": [
+        0.0340625,
+        0.6080255696083398,
+        0.09114583333333334
+      ],
+      "test_error": 0.02925,
+      "test_margin_loss": 0.08525,
+      "selected_count": 3,
+      "evaluation_count": 78,
+      "unique_evaluation_count": 78,
+      "algorithm_runtime_seconds": 0.1738257090037223,
+      "front_metrics_applicable": true,
+      "objective_context_id": "69e028bdb51b29d446bd124681ee897aa90b7abd284ca06143345dd9566ec326"
+    }
+  ],
+  "content_sha256": "cb9b16f20135c9b65efdca1cd1278f79dc49a83dc0094bcaf7dfd65f2e300b76",
+  "software_version": "2.0.0.dev0",
+  "verification": {
+    "all_four_prediction_label_hashes_match": true,
+    "historical_front_points_checked": 761,
+    "historical_representative_test_results_match": true,
+    "reused_prediction_cache": false,
+    "prediction_preparation_seconds": 62.760556708992226
+  }
+}

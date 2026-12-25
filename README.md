@@ -7,6 +7,11 @@ additional method. The repository includes source, tests, and the archived
 paper results in `data/` (see `data/README.md`). Downloaded input datasets,
 figures, manuscripts, and local caches are not distributed.
 
+Version `2.0.0` includes the frozen inputs and a complete offline analysis.
+See [SUPPLEMENT_V2.md](SUPPLEMENT_V2.md) for the simple-baseline experiments,
+one-command execution and result definitions, and [CHANGELOG.md](CHANGELOG.md)
+for the version boundary. Original paper-data archives remain unchanged.
+
 ## Setup
 
 Python 3.10 and Bash are required. On a machine with Conda:
@@ -25,6 +30,14 @@ downloads are placed in `data/cache/` and excluded from Git. Availability and
 upstream dataset licenses are governed by the respective providers.
 
 ## Reproduce
+
+For the revised manuscript, first run `bash scripts/reproduce_paper_v2.sh`
+after setup. This offline check needs no prediction cache or new training.
+It verifies the input and code hashes, computes the tables and figure data
+in a temporary directory and checks them against [data/paper_v2](data/paper_v2).
+See [SUPPLEMENT_V2.md](SUPPLEMENT_V2.md) for the data dictionary and fresh runs.
+The older reports below use historical analyses; do not mix their p-values
+or normalization with the revision.
 
 Run from the repository root with the environment activated:
 
@@ -87,6 +100,7 @@ only a pipeline check; it cannot reproduce the paper's reported statistics.
 The source code is available under the MIT License (see `LICENSE`). GitHub's
 "Cite this repository" function reads `CITATION.cff`, which identifies Yu Wang
 as the sole software citation author. The repository is
-https://github.com/bestwangyu/pddr-dols. No release DOI or article DOI is set
-yet. Create a versioned GitHub release for Zenodo archiving; do not treat a
-DOI as already assigned. No `rg` executable is required by the scripts.
+https://github.com/bestwangyu/pddr-dols. The earlier code/data release is archived
+at https://doi.org/10.5281/zenodo.23119297. This DOI identifies the earlier
+archive, not version 2.0.0. Cite the Zenodo version corresponding to the
+files used. No `rg` executable is required by the scripts.

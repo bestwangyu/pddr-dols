@@ -7,3 +7,5 @@ __pycache__/
 data/cache/
 results/
 *.log
+/PAPER_V2_AUDIT.md
+/releases/

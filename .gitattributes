@@ -1,0 +1,6 @@
+# Preserve historical result bytes and the offline verification hashes.
+data/** -text
+*.py text eol=lf
+*.sh text eol=lf
+VERSION text eol=lf
+requirements.txt text eol=lf
